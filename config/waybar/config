@@ -5,7 +5,7 @@
 
   "modules-left": [ "network", "network#wg" ],
   "modules-center": [ "niri/workspaces" ],
-  "modules-right": [ "tray", "custom/weather", "pulseaudio", "backlight", "battery", "clock"],
+  "modules-right": [ "tray", "custom/weather", "idle_inhibitor", "pulseaudio", "backlight", "battery", "clock"],
 
   // Left
   "network": {
